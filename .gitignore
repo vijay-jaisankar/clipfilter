@@ -218,3 +218,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# stress_testing_dataset folder and all files within it
+stress_testing_dataset/**
+stress_testing_dataset/

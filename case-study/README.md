@@ -16,3 +16,7 @@ To generate and apply these synthetic image filters, the [Qwen-Image-Edit-Fast H
 We qualitatively analyse the performance of GeoCLIP using path-occlusion blurring. [geoclip_qualitative_analysis.ipynb](./geoclip_qualitative_analysis.ipynb) contains more details on how the resulting heatmaps can be created and saved. The intention of this experiment is to explore this notion: *Can we find out the
 image regions the model is most sensitive to, and can this help reveal
 where and when the model goes wayward?*
+
+## Qwen VLLM Analysis
+
+We also explore the performance of using an equivalent Vision Large Language Model (VLLM) on the images in this case study.  [qwen3vl_filters_experiment.ipynb](./qwen3vl_filters_experiment.ipynb) contains methods used to run the vision-language model `Qwen3-VL-4B` (prompted to predict coordinates). The system prompts and model configurations can be found in the file.
