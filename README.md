@@ -34,6 +34,7 @@ Each subdirectory of this codebase contains nested READMEs with more information
 - To reproduce the results of/learn more about about the feasibility study on zero-shot city localisation, navigate to the [zero-shot-city-localisation](./zero-shot-city-localisation/README.md) directory.
 - To reproduce the results of/learn more about benchmarking the effects of applying famous aesthetic social media filters on geolocation, navigate to the [filter-application](./filter-application/README.md) directory.
 - To reproduce the results of/learn more about the case study on synthetic filter generation and application, and to visualise the results of our qualitative (patch-occlusion) analysis experiment, navigate to the [case-study](./case-study/README.md) directory.
+- To explore our early work on generating a universal adversarial perturbation as a colour filter, navigate to the [universal-adversarial-perturbation](./universal-adversarial-perturbation/README.md) directory.
 
 
 # Acknowledgements and Contact Details
