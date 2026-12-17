@@ -3,6 +3,9 @@
 
 Code release for the paper **CLIPFILTER: Towards assessing Geolocation privacy risks of CLIP-based models for Social media users**, accepted to [ICVGIP 2026](https://icvgip.in/2026/).
 
+[![View Poster](https://img.shields.io/badge/ICVGIP2026-poster-blue)](./static/CLIPFILTER_ICVGIP2026_Poster.pdf)
+
+
 ![Map Visualisation](./static/map_visualisation.jpeg)
 
 # TL;DR
